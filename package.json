@@ -1,0 +1,21 @@
+{
+  "name": "my-js-ai-agent",
+  "displayName": "My JS AI Agent",
+  "description": "My first AI agent",
+  "version": "0.0.1",
+  "engines": {
+    "vscode": "^1.90.0"
+  },
+  "main": "./extension.js",
+  "activationEvents": [
+    "*"
+  ],
+  "contributes": {
+    "commands": [
+      {
+        "command": "my-js-ai-agent.openUI",
+        "title": "Open AI Agent Dashboard"
+      }
+    ]
+  }
+}
